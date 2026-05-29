@@ -6,7 +6,7 @@
 <title>Sunshine DevCo. Power Platform for AI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0a;
@@ -18,8 +18,8 @@
     --text: #f5f5f5;
     --muted: #888888;
     --muted-2: #b3b3b3;
-    --accent: #ffb020;
-    --accent-hot: #ff7a1a;
+    --accent: #ffcd11;
+    --accent-hot: #e6a700;
     --signal: #00d4a8;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -123,7 +123,7 @@
   .hero-meta .div { color: var(--line-2); }
 
   h1.display {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Fraunces', Georgia, serif;
     font-size: clamp(48px, 7.2vw, 104px);
     line-height: 0.96;
     font-weight: 500;
@@ -131,7 +131,7 @@
     margin-bottom: 36px;
     max-width: 1100px;
   }
-  h1.display .it { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; color: var(--accent); letter-spacing: -0.02em; }
+  h1.display .it { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 500; color: var(--accent); letter-spacing: -0.02em; }
   h1.display .stack { display: block; }
 
   .lede {
@@ -211,7 +211,7 @@
   .section-label .num { color: var(--accent); }
 
   h2 {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Fraunces', Georgia, serif;
     font-size: clamp(36px, 4.8vw, 64px);
     line-height: 1.02;
     font-weight: 500;
@@ -219,10 +219,10 @@
     margin-bottom: 32px;
     max-width: 1100px;
   }
-  h2 .it { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; color: var(--accent); }
+  h2 .it { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 500; color: var(--accent); }
 
   h3 {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Fraunces', Georgia, serif;
     font-size: 24px;
     font-weight: 500;
     letter-spacing: -0.015em;
@@ -711,7 +711,7 @@
         <span class="stack">A power platform</span>
         <span class="stack">for <span class="it">AI demand.</span></span>
       </h1>
-      <p class="lede">Six sites under control across Texas and New Mexico, anchored by a 20 GW super-site in New Mexico. Backed by a 270,408-acre pipeline spanning Texas, Colorado, California, and New York. A 30+ GW platform built from solar, battery storage (BESS), natural gas, Solid Oxide Fuel Cells (SOFC), and modular data center build-out, sized to scale with buyer demand. Built without straining local grids or water utilities.</p>
+      <p class="lede">A 30+ GW energy platform across five states, anchored by a 20 GW power campus in New Mexico and five utility-scale sites in Texas. We pair solar, storage, and next-generation Solid Oxide Fuel Cells with hyperscale and modular data centers, delivering clean capacity that scales to demand.</p>
       <div class="cta-row">
         <a class="btn" data-nav="sites">Explore the Sites <span class="arrow">→</span></a>
         <a class="btn ghost" data-nav="contact">Contact the Team</a>
@@ -720,13 +720,12 @@
         <div class="terminal-head">
           <div class="dots"><span></span><span></span><span></span></div>
           <div>PORTFOLIO · MARCH 2026 · CONFIDENTIAL</div>
-          <div>v.3.16</div>
         </div>
         <div class="stat-grid stat-grid-5">
           <div class="stat-cell">
             <div class="k">Platform Scale</div>
             <div class="v">30+<span class="unit">GW</span></div>
-            <div class="sub">Solar + BESS + Gas + SOFC + Modular DC</div>
+            <div class="sub">Solar + BESS + Gas + SOFC + Hyperscale & Modular DC</div>
           </div>
           <div class="stat-cell">
             <div class="k">Acres Controlled</div>
@@ -739,14 +738,13 @@
             <div class="sub">423 sq mi · Under assessment</div>
           </div>
           <div class="stat-cell">
-            <div class="k">Geographies</div>
-            <div class="v">5<span class="unit">STATES</span></div>
+            <div class="k">States</div>
+            <div class="v">5</div>
             <div class="sub">TX · NM · CO · CA · NY</div>
           </div>
           <div class="stat-cell">
             <div class="k">Markets</div>
-            <div class="v" style="font-size:22px; padding-top:10px;">ERCOT · SPP<br>APS · NYISO · CAISO</div>
-            <div class="sub">5 grid jurisdictions</div>
+            <div class="v" style="font-size:22px; padding-top:10px;">ERCOT · SPP<br>WECC · NYISO · CAISO</div>
           </div>
         </div>
         <style>.stat-grid-5 { grid-template-columns: repeat(5, 1fr); } @media (max-width: 1100px) { .stat-grid-5 { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 600px) { .stat-grid-5 { grid-template-columns: 1fr; } }</style>
@@ -756,18 +754,36 @@
 
   <div class="marquee-wrap">
     <div class="marquee">
-      <span>MITCHELL <span class="accent">/ 4.5+ GW NEARBY LOAD</span></span>
-      <span>FLOYD <span class="accent">/ 765 KV DUAL-MARKET 2027</span></span>
-      <span>CULBERSON <span class="accent">/ 8,000 AC · EAST + WEST PHASES</span></span>
-      <span>CROSBY <span class="accent">/ OPPORTUNITY ZONE</span></span>
-      <span>SUTTON <span class="accent">/ &gt;300 MW GAS BTM</span></span>
-      <span>NE'ZAAD <span class="accent">/ 20 GW SUPER SITE</span></span>
-      <span>MITCHELL <span class="accent">/ 4.5+ GW NEARBY LOAD</span></span>
-      <span>FLOYD <span class="accent">/ 765 KV DUAL-MARKET 2027</span></span>
-      <span>CULBERSON <span class="accent">/ 8,000 AC · EAST + WEST PHASES</span></span>
-      <span>CROSBY <span class="accent">/ OPPORTUNITY ZONE</span></span>
-      <span>SUTTON <span class="accent">/ &gt;300 MW GAS BTM</span></span>
-      <span>NE'ZAAD <span class="accent">/ 20 GW SUPER SITE</span></span>
+      <span>MITCHELL AREA <span class="accent">/ 4.5+ GW LOAD</span></span>
+      <span>CROSBY <span class="accent">/ 1.6 GW UNDER CONSTRUCTION</span></span>
+      <span>FLOYD <span class="accent">/ 2.4+ GW ANNOUNCED LOAD</span></span>
+      <span>CULBERSON <span class="accent">/ 1.1 GW DATA CENTER · 2029</span></span>
+      <span>TRANSMISSION <span class="accent">/ 765 KV UPGRADE · 2027</span></span>
+      <span>SPP <span class="accent">/ $8.6B TRANSMISSION PLAN</span></span>
+      <span>AI COMPUTE <span class="accent">/ DOUBLING EVERY 7 MONTHS</span></span>
+      <span>US AI DATA CENTERS <span class="accent">/ ~80 GW BY 2030</span></span>
+      <span>US AI POWER DEMAND <span class="accent">/ ROUGHLY 3× BY 2030</span></span>
+      <span>AI SUPERCOMPUTER POWER <span class="accent">/ DOUBLING EVERY 13 MONTHS</span></span>
+      <span>HYPERSCALER CAPEX <span class="accent">/ 4× SINCE GPT-4</span></span>
+      <span>US DATA CENTERS <span class="accent">/ UP TO 580 TWh BY 2028</span></span>
+      <span>GW DATA CENTERS <span class="accent">/ BUILT IN UNDER 2 YEARS</span></span>
+      <span>AI COMPANY REVENUE <span class="accent">/ UP 9× IN TWO YEARS</span></span>
+      <span>AI POWER DEMAND <span class="accent">/ GIGAWATTS LANDING</span></span>
+      <span>MITCHELL AREA <span class="accent">/ 4.5+ GW LOAD</span></span>
+      <span>CROSBY <span class="accent">/ 1.6 GW UNDER CONSTRUCTION</span></span>
+      <span>FLOYD <span class="accent">/ 2.4+ GW ANNOUNCED LOAD</span></span>
+      <span>CULBERSON <span class="accent">/ 1.1 GW DATA CENTER · 2029</span></span>
+      <span>TRANSMISSION <span class="accent">/ 765 KV UPGRADE · 2027</span></span>
+      <span>SPP <span class="accent">/ $8.6B TRANSMISSION PLAN</span></span>
+      <span>AI COMPUTE <span class="accent">/ DOUBLING EVERY 7 MONTHS</span></span>
+      <span>US AI DATA CENTERS <span class="accent">/ ~80 GW BY 2030</span></span>
+      <span>US AI POWER DEMAND <span class="accent">/ ROUGHLY 3× BY 2030</span></span>
+      <span>AI SUPERCOMPUTER POWER <span class="accent">/ DOUBLING EVERY 13 MONTHS</span></span>
+      <span>HYPERSCALER CAPEX <span class="accent">/ 4× SINCE GPT-4</span></span>
+      <span>US DATA CENTERS <span class="accent">/ UP TO 580 TWh BY 2028</span></span>
+      <span>GW DATA CENTERS <span class="accent">/ BUILT IN UNDER 2 YEARS</span></span>
+      <span>AI COMPANY REVENUE <span class="accent">/ UP 9× IN TWO YEARS</span></span>
+      <span>AI POWER DEMAND <span class="accent">/ GIGAWATTS LANDING</span></span>
     </div>
   </div>
 
@@ -778,6 +794,15 @@
       <h2>Sunshine DevCo is a power developer <span class="it">built for AI demand.</span></h2>
       <p class="body" style="font-size:18px; max-width:880px;">Six sites under control. 270,408-acre pipeline across five states. A 30+ GW power platform combining solar, battery storage (BESS), natural gas, Solid Oxide Fuel Cells (SOFC), and modular data center build-out. SOFC and modular DC build-outs scale beyond the solar footprint, so capacity expands with buyer demand. Sunshine DevCo is the development platform power buyers contract with directly. The team handles land, interconnection, water, fiber, and behind-the-meter campus delivery end to end.</p>
       <p class="body" style="font-size:14px; color:var(--muted); max-width:880px; margin-top:24px;">A Sunshine company. Sister-company access to U.S. domestic solar PV manufacturing (Suniva, 4 GW IRA-compliant line). Capital structuring through Sunshine Fund.</p>
+      <style>
+        .tech-label { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); margin:34px 0 16px; }
+        .tech-tags { display:flex; flex-wrap:wrap; gap:10px; max-width:920px; }
+        .tech-tags span { font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--line-2); padding:9px 14px; }
+      </style>
+      <div class="tech-label">Technology Stack</div>
+      <div class="tech-tags">
+        <span>Solar PV</span><span>Battery Storage</span><span>Carbon Capture</span><span>Solid Oxide Fuel Cells (SOFC)</span><span>Modular Data Centers</span><span>Small Modular Reactors (SMR)</span><span>Air Cooling</span><span>U.S.-Made Solar</span>
+      </div>
     </div>
   </section>
 
@@ -837,17 +862,17 @@
     <div class="container">
       <div class="section-label"><span class="num">02</span> Community Commitments</div>
       <h2>Built <span class="it">with the community.</span></h2>
-      <p class="body" style="font-size:18px; max-width:880px;">Every Sunshine site is built to deliver power and jobs without straining local grids, water utilities, or taxpayer balance sheets. Closed-loop cooling, Solid Oxide Fuel Cells (SOFC), and on-site microgrids let the platform scale without raising residential electric rates or drawing on public drinking water for operations.</p>
+      <p class="body" style="font-size:18px; max-width:880px;">Every Sunshine site is built to deliver power and jobs without straining local grids, water utilities, or taxpayer balance sheets. High-efficiency gas turbines, air cooling, and Solid Oxide Fuel Cells (SOFC) are just some of the advanced technologies we deploy to scale clean, reliable power for the community, without raising residential electric rates or drawing on public drinking water for operations.</p>
 
       <div class="commit-grid">
         <div class="commit-col commit-will">
           <h4>What Sunshine DevCo Will Do</h4>
           <ul>
-            <li>Create thousands of construction jobs and ongoing operations jobs at competitive wages.</li>
-            <li>Prioritize training, upskilling, and hiring of residents in each host county and host community.</li>
+            <li>Create lasting construction and permanent operations jobs at competitive wages for the local community.</li>
+            <li>Prioritize training, upskilling, and hiring of residents in each community.</li>
             <li>Pay payments-in-lieu-of-taxes (PILOTs) to support schools, infrastructure, and local services.</li>
             <li>Deploy Solid Oxide Fuel Cells (SOFC) delivering approximately 92% lower NOx emissions than gas turbines.</li>
-            <li>Use closed-loop, non-evaporative cooling designed for regional water constraints.</li>
+            <li>Use air cooling designed for regional water constraints.</li>
             <li>Bear all energy costs of the campus. No impact on residents' rates or grid stability.</li>
             <li>Invest in local water-system upgrades, workforce programs, and community institutions where we build.</li>
           </ul>
@@ -886,7 +911,7 @@
         <span class="stack">Six sites.</span>
         <span class="stack">One <span class="it">platform.</span></span>
       </h1>
-      <p class="lede">Five in West Texas on ERCOT West. One in New Mexico on the APS / Four Corners grid. Plus a 270,408-acre development pipeline across Texas, Colorado, California, and New York. Each site underwritten for modular data center, BTM industrial, or utility-scale offtake, scalable over time. Closed-loop cooling. Zero impact on residential rates or public water utilities.</p>
+      <p class="lede">Five in West Texas on ERCOT West. One in New Mexico. Plus a 270,408-acre development pipeline across Texas, Colorado, California, and New York. Each site underwritten for modular data center, BTM industrial, or utility-scale offtake, scalable over time. Air cooling. Zero impact on residential rates or public water utilities.</p>
     </div>
   </div>
 
@@ -894,11 +919,12 @@
     <div class="container">
       <div class="sites-grid">
         <div class="site-card" data-site="ne-zaad">
-          <div class="tag-row"><span class="dot"></span>APS / FOUR CORNERS · ANCHOR</div>
+          <div class="tag-row"><span class="dot"></span>NEW MEXICO · ANCHOR</div>
           <div class="big">20<span class="unit">GW</span></div>
-          <div class="big-sub">Target Generation</div>
-          <div class="name">Ne'zaad Super Site</div>
+          <div class="big-sub">10 GW Solar / 10 GW Gas / 2 GW BESS</div>
+          <div class="name">New Mexico Super Site</div>
           <div class="loc">New Mexico · NM</div>
+          <div class="big-sub" style="margin-top:7px;">Hyperscale DC Campus · Manufacturing</div>
         </div>
         <div class="site-card" data-site="culberson">
           <div class="tag-row"><span class="dot"></span>ERCOT WEST · EAST + WEST PHASES</div>
@@ -906,27 +932,31 @@
           <div class="big-sub">AC Solar / 1.3 GW BESS</div>
           <div class="name">Culberson Solar + Storage</div>
           <div class="loc">Culberson County, TX</div>
+          <div class="big-sub" style="margin-top:7px;">Solar · BESS · Manufacturing · Modular DC</div>
         </div>
         <div class="site-card" data-site="floyd">
           <div class="tag-row"><span class="dot"></span>ERCOT WEST · SPP DUAL-MARKET</div>
-          <div class="big">0.47<span class="unit">GW</span></div>
-          <div class="big-sub">AC Solar / 0.24 GW BESS</div>
+          <div class="big">470<span class="unit">MW</span></div>
+          <div class="big-sub">AC Solar / 240 MW BESS</div>
           <div class="name">Floyd Solar + Storage</div>
           <div class="loc">Floyd County, TX</div>
+          <div class="big-sub" style="margin-top:7px;">Solar · BESS · Manufacturing · Modular DC</div>
         </div>
         <div class="site-card" data-site="mitchell">
           <div class="tag-row"><span class="dot"></span>ERCOT WEST · ACTIVE GINR</div>
-          <div class="big">0.40<span class="unit">GW</span></div>
-          <div class="big-sub">AC Solar / 0.20 GW BESS</div>
+          <div class="big">400<span class="unit">MW</span></div>
+          <div class="big-sub">AC Solar / 200 MW BESS</div>
           <div class="name">Mitchell Solar + Storage</div>
           <div class="loc">Mitchell / Nolan County, TX</div>
+          <div class="big-sub" style="margin-top:7px;">Solar · BESS · Manufacturing · Modular DC</div>
         </div>
         <div class="site-card" data-site="crosby">
           <div class="tag-row"><span class="dot"></span>ERCOT WEST · OPPORTUNITY ZONE</div>
-          <div class="big">0.24<span class="unit">GW</span></div>
-          <div class="big-sub">AC Solar / 0.12 GW BESS</div>
+          <div class="big">240<span class="unit">MW</span></div>
+          <div class="big-sub">AC Solar / 120 MW BESS</div>
           <div class="name">Crosby Solar + Storage</div>
           <div class="loc">Crosby County, TX</div>
+          <div class="big-sub" style="margin-top:7px;">Solar · BESS · Manufacturing · Modular DC</div>
         </div>
         <div class="site-card" data-site="sutton">
           <div class="tag-row"><span class="dot"></span>ERCOT WEST · GAS + SOLAR + STORAGE</div>
@@ -934,6 +964,7 @@
           <div class="big-sub">Confirmed Gas Delivery</div>
           <div class="name">Sutton Gas + Solar + Storage</div>
           <div class="loc">Sutton County, TX</div>
+          <div class="big-sub" style="margin-top:7px;">Solar · BESS · Manufacturing · Modular DC</div>
         </div>
       </div>
     </div>
@@ -952,21 +983,21 @@
           <div class="pl-big">63,371<span class="unit">AC</span></div>
           <div class="pl-name">West Texas</div>
           <div class="pl-meta">765 kV PUCT-approved corridor</div>
-          <div class="pl-desc">On-acreage 138 kV substation. Major transmission expansion in development.</div>
+          <div class="pl-desc">On-acreage 138 kV substation. Major transmission expansion in development. Suitable for manufacturing and modular data centers.</div>
         </div>
         <div class="pipeline-card">
           <div class="pl-tag">ERCOT FAR WEST · DESKTOP STUDIES</div>
           <div class="pl-big">54,716<span class="unit">AC</span></div>
           <div class="pl-name">West Texas (Permian)</div>
           <div class="pl-meta">345/138 kV station expansion · ERCOT RTP project</div>
-          <div class="pl-desc">765 kV corridor adjacent to the Culberson site. Permian basin proximity.</div>
+          <div class="pl-desc">765 kV corridor adjacent to the Culberson site. Permian basin proximity. Suitable for manufacturing and modular data centers.</div>
         </div>
         <div class="pipeline-card">
           <div class="pl-tag">SPP · DESKTOP STUDIES</div>
           <div class="pl-big">53,312<span class="unit">AC</span></div>
           <div class="pl-name">South Plains, Texas</div>
           <div class="pl-meta">SPP $8.6B transmission plan (Nov 2025) · 765 kV across footprint</div>
-          <div class="pl-desc">Multi-region SPP footprint. Approved transmission build delivers grid capacity across the assets.</div>
+          <div class="pl-desc">Multi-region SPP footprint. Approved transmission build delivers grid capacity across the assets. Suitable for manufacturing and modular data centers.</div>
         </div>
         <div class="pipeline-card">
           <div class="pl-tag">SOUTHERN COLORADO · ACTIVE EVALUATION</div>
@@ -980,21 +1011,21 @@
           <div class="pl-big">18,000<span class="unit">AC</span></div>
           <div class="pl-name">California. Multiple Sites</div>
           <div class="pl-meta">CAISO market access</div>
-          <div class="pl-desc">~18,000 acres across multiple sites. Details under wraps pending entitlement work.</div>
+          <div class="pl-desc">~18,000 acres across multiple sites. Suitable for manufacturing and modular data centers.</div>
         </div>
         <div class="pipeline-card">
-          <div class="pl-tag">NYISO · EXECUTED BESS LEASES</div>
+          <div class="pl-tag">NYISO · BESS</div>
           <div class="pl-big">2<span class="unit">SITES</span></div>
           <div class="pl-name">New York State. BESS</div>
-          <div class="pl-meta">Two executed BESS leases · Partnership opportunities</div>
-          <div class="pl-desc">Two executed BESS leases in NYISO. Partnership and co-development opportunities on both projects.</div>
+          <div class="pl-meta">Battery storage</div>
+          <div class="pl-desc">BESS development in New York (NYISO).</div>
         </div>
         <div class="pipeline-card">
           <div class="pl-tag">SPP · DESKTOP STUDIES</div>
           <div class="pl-big">2,027<span class="unit">AC</span></div>
           <div class="pl-name">West Texas (SPP)</div>
           <div class="pl-meta">SPP jurisdiction</div>
-          <div class="pl-desc">Permian basin proximity. Desktop studies in progress.</div>
+          <div class="pl-desc">Permian basin proximity. Desktop studies in progress. Suitable for manufacturing and modular data centers.</div>
         </div>
       </div>
     </div>
@@ -1069,10 +1100,10 @@
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
           <span class="tag">ANCHOR SITE</span><span class="div">/</span>
-          <span>NEW MEXICO · APS / FOUR CORNERS GRID</span>
+          <span>NEW MEXICO</span>
         </div>
-        <h2>Ne'zaad <span class="it">Super Site.</span></h2>
-        <p class="lede">Up to 10 GW solar + 10 GW gas turbine + 2 GW BESS in New Mexico. Four Corners 500/345 kV substation under one mile from all parcels. Retiring 1,540 MW Four Corners coal plant delivers stranded transmission capacity in 2031. Regional utility co-development and interconnection partner in place.</p>
+        <h2>New Mexico <span class="it">Super Site.</span></h2>
+        <p class="lede">Up to 10 GW solar + 10 GW gas turbine + 2 GW BESS in New Mexico. A 500/345 kV substation under one mile from all parcels. A retiring 1,540 MW coal plant delivers stranded transmission capacity in 2031. Regional utility co-development and interconnection partner in place. The only site in the portfolio suited for a hyperscale data center campus alongside on-site manufacturing.</p>
         <div class="headline-stat">
           <div class="v">$2.0<span class="unit">B</span></div>
           <div class="k">Pre-Money Valuation · $200M Q2 Raise · $15B Project Debt Target</div>
@@ -1129,7 +1160,7 @@
           <span>CULBERSON COUNTY · ERCOT WEST · EAST + WEST PHASES</span>
         </div>
         <h2>Culberson <span class="it">Solar + Storage.</span></h2>
-        <p class="lede">8,000 leased acres across East and West phases (11,638 suitable). Highest BESS spreads in the portfolio ($139.14/MWh historical). Positive node-zone basis (+$3.11/MWh). rare in ERCOT West. 1.6+ GW of announced load within 50 miles including LandBridge Reeves County 1,100 MW DC (2029 COD).</p>
+        <p class="lede">8,000 leased acres across East and West phases (11,638 suitable). Highest BESS spreads in the portfolio ($139.14/MWh historical). Positive node-zone basis (+$3.11/MWh). rare in ERCOT West. 1.6+ GW of announced load within 50 miles including LandBridge Reeves County 1,100 MW DC (2029 COD). Suited for on-site manufacturing and modular data center development.</p>
         <div class="headline-stat">
           <div class="v">+$3.11</div>
           <div class="k">Node-Zone Basis Premium / MWh vs. ERCOT West</div>
@@ -1186,7 +1217,7 @@
           <span>FLOYD COUNTY · 765 KV UPGRADE 2027</span>
         </div>
         <h2>Floyd <span class="it">Solar + Storage.</span></h2>
-        <p class="lede">765 kV transmission upgrade planned for 2027 along the TUCO-Oklaunion North corridor, dual market access to SPP and ERCOT. Landowner has signed LOI for small modular reactor development on-site. ~2.4 GW of announced large load including ADM Milling, TeraWulf, and Lancium Childress.</p>
+        <p class="lede">765 kV transmission upgrade planned for 2027 along the TUCO-Oklaunion North corridor, dual market access to SPP and ERCOT. Landowner has signed LOI for small modular reactor development on-site. ~2.4 GW of announced large load including ADM Milling, TeraWulf, and Lancium Childress. Suited for on-site manufacturing and modular data center development.</p>
         <div class="headline-stat">
           <div class="v">765<span class="unit">kV</span></div>
           <div class="k">Transmission Upgrade · SPP + ERCOT Dual-Market 2027</div>
@@ -1199,9 +1230,9 @@
           <div class="site-panel">
             <h4>Capacity</h4>
             <ul>
-              <li><span class="lbl">Solar (AC)</span><span class="val">0.47 GW</span></li>
-              <li><span class="lbl">Solar (DC)</span><span class="val">0.57 GW</span></li>
-              <li><span class="lbl">BESS</span><span class="val">0.24 GW / 471 MWh</span></li>
+              <li><span class="lbl">Solar (AC)</span><span class="val">470 MW</span></li>
+              <li><span class="lbl">Solar (DC)</span><span class="val">570 MW</span></li>
+              <li><span class="lbl">BESS</span><span class="val">240 MW / 471 MWh</span></li>
               <li><span class="lbl">Site Control</span><span class="val">1,943 ac</span></li>
               <li><span class="lbl">Expansion Option</span><span class="val">+770 ac (LOI)</span></li>
               <li><span class="lbl">Suitable</span><span class="val">1,823 ac</span></li>
@@ -1243,7 +1274,7 @@
           <span>MITCHELL / NOLAN COUNTY · GINR 29INR0276</span>
         </div>
         <h2>Mitchell <span class="it">Solar + Storage.</span></h2>
-        <p class="lede">2,437 acres in Mitchell / Nolan County with on-site 345 kV Oncor transmission. Active ERCOT GINR (29INR0276). Tax abatement underway. Within 25 miles: Zeus Mitchell (2,100 MW), Zeus Scurry (1,050 MW), Anthropic Data Center (~800 MW, 4 miles), Cipher Barber Lake (300 MW), Clean Energy Hydrogen (250 MW).</p>
+        <p class="lede">2,437 acres in Mitchell / Nolan County with on-site 345 kV Oncor transmission. Active ERCOT GINR (29INR0276). Tax abatement underway. Within 25 miles: Zeus Mitchell (2,100 MW), Zeus Scurry (1,050 MW), Anthropic Data Center (~800 MW, 4 miles), Cipher Barber Lake (300 MW), Clean Energy Hydrogen (250 MW). Suited for on-site manufacturing and modular data center development.</p>
         <div class="headline-stat">
           <div class="v">4.5<span class="unit">GW+</span></div>
           <div class="k">Announced Load Within 25 Miles</div>
@@ -1256,9 +1287,9 @@
           <div class="site-panel">
             <h4>Capacity</h4>
             <ul>
-              <li><span class="lbl">Solar (AC)</span><span class="val">0.40 GW</span></li>
-              <li><span class="lbl">Solar (DC)</span><span class="val">0.48 GW</span></li>
-              <li><span class="lbl">BESS</span><span class="val">0.20 GW / 402 MWh</span></li>
+              <li><span class="lbl">Solar (AC)</span><span class="val">400 MW</span></li>
+              <li><span class="lbl">Solar (DC)</span><span class="val">480 MW</span></li>
+              <li><span class="lbl">BESS</span><span class="val">200 MW / 402 MWh</span></li>
               <li><span class="lbl">Site Control</span><span class="val">2,437 ac</span></li>
               <li><span class="lbl">ERCOT GINR</span><span class="val">29INR0276 active</span></li>
               <li><span class="lbl">Tax Abatement</span><span class="val">Underway</span></li>
@@ -1300,7 +1331,7 @@
           <span>SUTTON COUNTY · I-10 CORRIDOR · TARGET COD 2028</span>
         </div>
         <h2>Sutton <span class="it">Gas + Solar + Storage.</span></h2>
-        <p class="lede">&gt;300 MW of confirmed gas delivery capacity directly off I-10 between Houston and El Paso. Gas, water, solar, and fiber all on-site, complete behind-the-meter package. Landowner has confirmed openness to SMR development. Adjacent 750 MW NextEra wind lease (COD 2028) offers redundancy.</p>
+        <p class="lede">&gt;300 MW of confirmed gas delivery capacity directly off I-10 between Houston and El Paso. Gas, water, solar, and fiber all on-site, complete behind-the-meter package. Landowner has confirmed openness to SMR development. Adjacent 750 MW NextEra wind lease (COD 2028) offers redundancy. Suited for on-site manufacturing and modular data center development.</p>
         <div class="headline-stat">
           <div class="v">300<span class="unit">MW+</span></div>
           <div class="k">Confirmed Gas-Supported Delivery Capacity</div>
@@ -1356,7 +1387,7 @@
           <span>CROSBY COUNTY · CREZ COTTONWOOD CORRIDOR</span>
         </div>
         <h2>Crosby <span class="it">Solar + Storage.</span></h2>
-        <p class="lede">1,522 acres (1,011 + 511-acre expansion parcel) on the CREZ Cottonwood-Dermott 345 kV corridor (Operating). Texas Solar Nova 1 &amp; 2 (~455 MW) already interconnected at the same substation. Opportunity Zone designation. ~1,774 MW of nearby load including the Helios Crypto Mine (1,600 MW, construction). 765 kV upgrade planned on the same corridor that serves Floyd.</p>
+        <p class="lede">1,522 acres (1,011 + 511-acre expansion parcel) on the CREZ Cottonwood-Dermott 345 kV corridor (Operating). Texas Solar Nova 1 &amp; 2 (~455 MW) already interconnected at the same substation. Opportunity Zone designation. ~1,774 MW of nearby load including the Helios Crypto Mine (1,600 MW, construction). 765 kV upgrade planned on the same corridor that serves Floyd. Suited for on-site manufacturing and modular data center development.</p>
         <div class="headline-stat">
           <div class="v">1,774<span class="unit">MW</span></div>
           <div class="k">Nearby Load Including Helios 1.6 GW Under Construction</div>
@@ -1369,9 +1400,9 @@
           <div class="site-panel">
             <h4>Capacity</h4>
             <ul>
-              <li><span class="lbl">Solar (AC)</span><span class="val">0.24 GW</span></li>
-              <li><span class="lbl">Solar (DC)</span><span class="val">0.3 GW</span></li>
-              <li><span class="lbl">BESS</span><span class="val">0.12 GW / 140 MWh</span></li>
+              <li><span class="lbl">Solar (AC)</span><span class="val">240 MW</span></li>
+              <li><span class="lbl">Solar (DC)</span><span class="val">300 MW</span></li>
+              <li><span class="lbl">BESS</span><span class="val">120 MW / 140 MWh</span></li>
               <li><span class="lbl">Site Control</span><span class="val">1,522 ac</span></li>
               <li><span class="lbl">Suitable</span><span class="val">980 ac</span></li>
               <li><span class="lbl">Zone</span><span class="val">Opportunity Zone</span></li>
@@ -1432,21 +1463,21 @@
           <div class="team-card">
             <div class="name">James Brown</div>
             <div class="role">Co-CEO · Sunshine DevCo<br>Partner · Sunshine Fund</div>
-            <div class="bio">Cross-sector entrepreneur and greenfield developer. Merging five active utility-scale developments in West Texas into the Sunshine family.</div>
+            <div class="bio">Co-founder of the West Texas development portfolio, leading capital raising and deal structuring. Co-designed the company's land-lease structure to work for both landowners and project financiers, and originated its five active utility-scale sites. Background in multifamily real estate development. Enjoys building lasting partnerships with landowners and communities.</div>
           </div>
           <div class="team-card">
             <div class="name">Trace Thompson</div>
             <div class="role">Co-CEO · Sunshine DevCo<br>Partner · Sunshine Fund</div>
-            <div class="bio">Fifth-generation Texan with deep regional networks. Merging five active utility-scale developments in West Texas into the Sunshine family.</div>
+            <div class="bio">Co-founder of the West Texas sites and pipeline, and a fifth-generation, locally rooted Texan with deep landowner and county relationships. Co-designed the company's land-lease structure and originated land positions across the portfolio. Leads on-the-ground origination and community relationships, building lasting trust with landowners and communities.</div>
           </div>
           <div class="team-card">
             <div class="name">Marcus Jacobsson</div>
-            <div class="role">Sunshine DevCo<br>Co-Founder &amp; CEO · Sunshine Fund · Advisor · Lion Point Capital</div>
-            <div class="bio">Former energy-tech investor. Founder of Symbio.vc; Venture Partner at Norrsken.vc (2011 to 2025). Tipser (acq. 2021), Kortio (acq. 2019). MSc Industrial Engineering, Linköping; Renewable Energy &amp; Storage, Stanford.</div>
+            <div class="role">Co-Founder &amp; CEO · Sunshine Fund<br>Advisor · Lion Point Capital</div>
+            <div class="bio">Energy investor. Founder of Symbio.vc; Venture Partner at Norrsken.vc (2011 to 2025). Tipser (acq. 2021), Kortio (acq. 2019). MSc Industrial Engineering, Linköping; Renewable Energy &amp; Storage, Stanford.</div>
           </div>
           <div class="team-card">
             <div class="name">David Juracich</div>
-            <div class="role">Sunshine DevCo<br>Partner · Sunshine Fund · Advisor · Lion Point Capital</div>
+            <div class="role">Partner · Sunshine Fund<br>Advisor · Lion Point Capital</div>
             <div class="bio">Three utility-scale solar projects in operation. Prior Partner at Standard Power, led 2 GW HPC data center development in Ohio and Pennsylvania. Prior Partner JDS Development Group (3,000 units, NYC/Miami); former USD IRS derivatives trader across Tokyo, Hong Kong, London, New York.</div>
           </div>
         </div>
@@ -1468,7 +1499,7 @@
         <span class="stack">Let's talk</span>
         <span class="stack"><span class="it">power.</span></span>
       </h1>
-      <p class="lede">For power buyers, data center developers, offtake counterparties, county leaders, and community partners. The Sunshine DevCo team handles site discussions, community commitments, and term sheet structuring. Approved counterparties can sign in for site studies, GINR documentation, and project economics.</p>
+      <p class="lede">For power buyers, data center developers, offtake counterparties, technology providers, landowners, county leaders, and community partners. The Sunshine DevCo team handles site discussions, community commitments, and partnership opportunities. Approved counterparties can sign in for site studies, GINR documentation, and project economics.</p>
     </div>
   </div>
 
@@ -1477,8 +1508,8 @@
       <div class="reach-out">
         <div class="role-tag">/ REACH OUT</div>
         <div class="name">Get in touch</div>
-        <a class="email" href="mailto:info@deco.sunshin.fund">info@deco.sunshin.fund</a>
-        <div class="scope">Power buyers, data center developers, offtake counterparties, county leaders, community partners. Reach the Sunshine DevCo team for site discussions, community commitments, and term sheet structuring.</div>
+        <a class="email" href="mailto:james@sunshine.fund">james@sunshine.fund</a>
+        <a class="email" href="mailto:trace@sunshine.fund" style="margin-left:28px;">trace@sunshine.fund</a>
       </div>
     </div>
   </section>
@@ -1525,7 +1556,7 @@
   </div>
   <div class="small">
     <span>© 2026 SUNSHINE DEVCO · A SUNSHINE COMPANY</span>
-    <span>CONFIDENTIAL · FOR APPROVED COUNTERPARTIES</span>
+    <span>CONFIDENTIAL</span>
   </div>
 </footer>
 <style>
