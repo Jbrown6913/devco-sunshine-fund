@@ -49,9 +49,9 @@
   }
   .brand-mark {
     display: flex; align-items: center; gap: 10px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13px; letter-spacing: 0.04em; text-transform: none;
-    color: var(--text); font-weight: 500;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 15px; letter-spacing: -0.01em; text-transform: none;
+    color: var(--text); font-weight: 600;
   }
   .brand-icon {
     width: 22px; height: 22px;
@@ -63,8 +63,8 @@
   nav.top ul { list-style: none; display: flex; gap: 4px; }
   nav.top ul a {
     color: var(--muted); text-decoration: none;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 14px; font-weight: 500; letter-spacing: 0; text-transform: none;
     padding: 8px 14px;
     border: 1px solid transparent;
     transition: all 0.2s;
@@ -74,8 +74,8 @@
   nav.top ul a.active { color: var(--accent); border-color: var(--accent); }
   .nav-actions { display: flex; align-items: center; gap: 12px; }
   .nav-cta {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 14px; letter-spacing: 0; text-transform: none;
     padding: 10px 18px;
     background: var(--accent); color: #000;
     text-decoration: none; font-weight: 600;
@@ -103,14 +103,15 @@
   .hero-meta {
     display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
     margin-bottom: 40px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 13px; letter-spacing: 0; text-transform: none; font-weight: 500;
     color: var(--muted);
   }
   .hero-meta .tag {
-    padding: 4px 10px;
+    padding: 4px 11px;
     border: 1px solid var(--line-2);
     color: var(--accent);
+    font-weight: 600;
   }
   .hero-meta .div { color: var(--line-2); }
   h1.display {
@@ -188,8 +189,8 @@
   .section-label {
     display: flex; align-items: center; gap: 16px;
     margin-bottom: 32px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 13px; letter-spacing: 0; text-transform: none; font-weight: 500;
     color: var(--muted);
   }
   .section-label::before {
@@ -628,7 +629,7 @@
   @media (max-width: 900px) {
     nav.top { padding: 12px 20px; flex-wrap: wrap; gap: 10px; }
     nav.top ul { gap: 0; flex-wrap: wrap; }
-    nav.top ul a { padding: 6px 10px; font-size: 10px; letter-spacing: 0.1em; }
+    nav.top ul a { padding: 6px 10px; font-size: 13px; letter-spacing: 0; }
     .nav-cta { display: none; }
     section { padding: 80px 24px; }
     .hero { padding: 80px 24px 60px; }
@@ -671,9 +672,9 @@
   <div class="hero">
     <div class="container">
       <div class="hero-meta">
-        <span class="tag" style="text-transform:none;">Sunshine DevCo</span>
+        <span class="tag">Sunshine DevCo</span>
         <span class="div">/</span>
-        <span>DEVELOPMENT PLATFORM</span>
+        <span>Development Platform</span>
       </div>
       <h1 class="display">
         <span class="stack">A power platform</span>
@@ -717,7 +718,7 @@
           <div class="stat-cell">
             <div class="k">Platform Scale</div>
             <div class="v">30+<span class="unit">GW</span></div>
-            <div class="sub">Solar + BESS + Gas + SOFC + Hyperscale & Modular DC</div>
+            <div class="sub">Solar + BESS + Gas + SOFC + Hyperscale DC Campus</div>
           </div>
           <div class="stat-cell">
             <div class="k">Acres Controlled</div>
@@ -749,13 +750,13 @@
       <p class="body" style="font-size:18px; max-width:880px;">Sunshine DevCo is the project development arm of the Sunshine Group, the platform power buyers contract with directly. Six sites under control. 267,408-acre pipeline across four states. A 30+ GW power platform combining solar, battery storage (BESS), natural gas, Solid Oxide Fuel Cells (SOFC), and modular data center build-out. SOFC and modular DC build-outs scale beyond the solar footprint, so capacity expands with buyer demand. The team handles land, interconnection, water, fiber, and behind-the-meter campus delivery end to end.</p>
       <p class="body" style="font-size:14px; color:var(--muted); max-width:880px; margin-top:24px;">A Sunshine company. Sister-company access to U.S. domestic solar PV manufacturing (Suniva, 4 GW IRA-compliant line). Capital structuring through Sunshine Fund.</p>
       <style>
-        .tech-label { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); margin:34px 0 16px; }
+        .tech-label { font-family:'Inter',-apple-system,sans-serif; font-size:13px; letter-spacing:0; text-transform:none; font-weight:500; color:var(--muted); margin:34px 0 16px; }
         .tech-tags { display:flex; flex-wrap:wrap; gap:10px; max-width:920px; }
         .tech-tags span { font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); border:1px solid var(--line-2); padding:9px 14px; }
       </style>
       <div class="tech-label">Technology Stack</div>
       <div class="tech-tags">
-        <span>Solar PV</span><span>Battery Storage</span><span>Carbon Capture</span><span>Solid Oxide Fuel Cells (SOFC)</span><span>Modular Data Centers</span><span>Small Modular Reactors (SMR)</span><span>Air Cooling</span><span>U.S.-Made Solar</span>
+        <span>Solar PV</span><span>Battery Storage</span><span>Carbon Capture</span><span>Solid Oxide Fuel Cells (SOFC)</span><span>Modular Data Centers</span><span>Small Modular Reactors (SMR)</span><span>Immersive Cooling</span><span>U.S.-Made Solar</span>
       </div>
     </div>
   </section>
@@ -814,7 +815,7 @@
     <div class="container">
       <div class="section-label"><span class="num">02</span> Community Commitments</div>
       <h2>Built <span class="it">with the community.</span></h2>
-      <p class="body" style="font-size:18px; max-width:880px;">Every Sunshine site is built to deliver power and jobs without straining local grids, water utilities, or taxpayer balance sheets. High-efficiency gas turbines, air cooling, and Solid Oxide Fuel Cells (SOFC) are just some of the advanced technologies we deploy to scale clean, reliable capacity, without raising residential electric rates or drawing on public drinking water for operations.</p>
+      <p class="body" style="font-size:18px; max-width:880px;">Every Sunshine site is built to deliver power and jobs without straining local grids, water utilities, or taxpayer balance sheets. High-efficiency gas turbines, immersive cooling, and Solid Oxide Fuel Cells (SOFC) are just some of the advanced technologies we deploy to scale clean, reliable capacity, without raising residential electric rates or drawing on public drinking water for operations.</p>
       <div class="commit-grid">
         <div class="commit-col commit-will">
           <h4>What Sunshine DevCo Will Do</h4>
@@ -823,7 +824,7 @@
             <li>Prioritize training, upskilling, and hiring of residents in each community.</li>
             <li>Pay payments-in-lieu-of-taxes (PILOTs) to support schools, infrastructure, and local services.</li>
             <li>Deploy Solid Oxide Fuel Cells (SOFC) delivering approximately 92% lower NOx emissions than gas turbines.</li>
-            <li>Use air cooling designed for regional water constraints.</li>
+            <li>Use immersive cooling designed for regional water constraints.</li>
             <li>Bear all energy costs of the campus. No impact on residents' rates or grid stability.</li>
             <li>Invest in local water-system upgrades, workforce programs, and community institutions where we build.</li>
           </ul>
@@ -850,15 +851,15 @@
   <div class="hero">
     <div class="container">
       <div class="hero-meta">
-        <span class="tag">PORTFOLIO</span>
+        <span class="tag">Portfolio</span>
         <span class="div">/</span>
-        <span>6 CONTROLLED · +270K AC PIPELINE</span>
+        <span>6 Controlled · +270K AC Pipeline</span>
       </div>
       <h1 class="display">
         <span class="stack">Six sites.</span>
         <span class="stack">One <span class="it">platform.</span></span>
       </h1>
-      <p class="lede">Five in West Texas on ERCOT West. One in New Mexico. Plus a 267,408-acre development pipeline across Texas, Colorado, and California. Each site underwritten for modular data center, BTM industrial, or utility-scale offtake, scalable over time. Air cooling. Zero impact on residential rates or public water utilities.</p>
+      <p class="lede">Five in West Texas on ERCOT West. One in New Mexico. Plus a 267,408-acre development pipeline across Texas, Colorado, and California. Each site underwritten for modular data center, BTM industrial, or utility-scale offtake, scalable over time. Immersive cooling. Zero impact on residential rates or public water utilities.</p>
     </div>
   </div>
   <section style="padding-top:60px;">
@@ -1028,8 +1029,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">ANCHOR SITE</span><span class="div">/</span>
-          <span>NEW MEXICO</span>
+          <span class="tag">Anchor Site</span><span class="div">/</span>
+          <span>New Mexico</span>
         </div>
         <h2>New Mexico <span class="it">Super Site.</span></h2>
         <p class="lede">Up to 10 GW solar + 10 GW gas turbine + 2 GW BESS in New Mexico. A 500/345 kV substation under one mile from all parcels. A retiring 1,540 MW coal plant delivers stranded transmission capacity in 2031. Regional utility co-development and interconnection partner in place. The only site in the portfolio suited for a hyperscale data center campus alongside on-site manufacturing.</p>
@@ -1084,8 +1085,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">LARGEST TEXAS SITE</span><span class="div">/</span>
-          <span>CULBERSON COUNTY · ERCOT WEST · EAST + WEST PHASES</span>
+          <span class="tag">Largest Texas Site</span><span class="div">/</span>
+          <span>Culberson County · ERCOT West · East + West Phases</span>
         </div>
         <h2>Culberson <span class="it">Solar + Storage.</span></h2>
         <p class="lede">8,000 leased acres across East and West phases (11,638 suitable). Highest BESS spreads in the portfolio ($139.14/MWh historical). Positive node-zone basis (+$3.11/MWh). rare in ERCOT West. 1.6+ GW of announced load within 50 miles including LandBridge Reeves County 1,100 MW DC (2029 COD). Suited for on-site manufacturing and modular data center development.</p>
@@ -1140,8 +1141,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">DUAL-MARKET</span><span class="div">/</span>
-          <span>FLOYD COUNTY · 765 KV UPGRADE 2027</span>
+          <span class="tag">Dual-Market</span><span class="div">/</span>
+          <span>Floyd County · 765 kV Upgrade 2027</span>
         </div>
         <h2>Floyd <span class="it">Solar + Storage.</span></h2>
         <p class="lede">765 kV transmission upgrade planned for 2027 along the TUCO-Oklaunion North corridor, dual market access to SPP and ERCOT. Landowner has signed LOI for small modular reactor development on-site. ~2.4 GW of announced large load including ADM Milling, TeraWulf, and Lancium Childress. Suited for on-site manufacturing and modular data center development.</p>
@@ -1196,8 +1197,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">DEMAND-DENSE</span><span class="div">/</span>
-          <span>MITCHELL / NOLAN COUNTY · GINR 29INR0276</span>
+          <span class="tag">Demand-Dense</span><span class="div">/</span>
+          <span>Mitchell / Nolan County · GINR 29INR0276</span>
         </div>
         <h2>Mitchell <span class="it">Solar + Storage.</span></h2>
         <p class="lede">2,437 acres in Mitchell / Nolan County with on-site 345 kV Oncor transmission. Active ERCOT GINR (29INR0276). Tax abatement underway. Within 25 miles: Zeus Mitchell (2,100 MW), Zeus Scurry (1,050 MW), Anthropic Data Center (~800 MW, 4 miles), Cipher Barber Lake (300 MW), Clean Energy Hydrogen (250 MW). Suited for on-site manufacturing and modular data center development.</p>
@@ -1252,8 +1253,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">PIPELINE · ACTIVE NEGOTIATION</span><span class="div">/</span>
-          <span>SUTTON COUNTY · I-10 CORRIDOR · TARGET COD 2028</span>
+          <span class="tag">Pipeline · Active Negotiation</span><span class="div">/</span>
+          <span>Sutton County · I-10 Corridor · Target COD 2028</span>
         </div>
         <h2>Sutton <span class="it">Gas + Solar + Storage.</span></h2>
         <p class="lede">&gt;300 MW of confirmed gas delivery capacity directly off I-10 between Houston and El Paso. Gas, water, solar, and fiber all on-site, complete behind-the-meter package. Landowner has confirmed openness to SMR development. Adjacent 750 MW NextEra wind lease (COD 2028) offers redundancy. Suited for on-site manufacturing and modular data center development.</p>
@@ -1307,8 +1308,8 @@
       <div class="container">
         <a class="back" data-back>← BACK TO PORTFOLIO</a>
         <div class="hero-meta">
-          <span class="tag">OPPORTUNITY ZONE</span><span class="div">/</span>
-          <span>CROSBY COUNTY · CREZ COTTONWOOD CORRIDOR</span>
+          <span class="tag">Opportunity Zone</span><span class="div">/</span>
+          <span>Crosby County · CREZ Cottonwood Corridor</span>
         </div>
         <h2>Crosby <span class="it">Solar + Storage.</span></h2>
         <p class="lede">1,522 acres (1,011 + 511-acre expansion parcel) on the CREZ Cottonwood-Dermott 345 kV corridor (Operating). Texas Solar Nova 1 &amp; 2 (~455 MW) already interconnected at the same substation. Opportunity Zone designation. ~1,774 MW of nearby load including the Helios Crypto Mine (1,600 MW, construction). 765 kV upgrade planned on the same corridor that serves Floyd. Suited for on-site manufacturing and modular data center development.</p>
@@ -1364,8 +1365,8 @@
   <div class="hero" style="padding:110px 32px 36px;">
     <div class="container">
       <div class="hero-meta">
-        <span class="tag">LEADERSHIP</span><span class="div">/</span>
-        <span style="text-transform:none;">Sunshine DevCo, a Sunshine Company</span>
+        <span class="tag">Leadership</span><span class="div">/</span>
+        <span>Sunshine DevCo, a Sunshine Company</span>
       </div>
     </div>
   </div>
@@ -1376,12 +1377,12 @@
           <div class="team-card">
             <div class="name">Jimmy Brown</div>
             <div class="role">Co-Founder & Co-CEO · Sunshine DevCo<br>Partner · Sunshine Fund</div>
-            <div class="bio">Development, site origination, capital raising, and deal structuring. Created the company's landowner-and-financier lease structure and originated its five active utility-scale sites. Background in multifamily real estate development.</div>
+            <div class="bio">Development, site origination, capital raising, and deal structuring. Created the landowner-and-financier lease structure for the Texas sites and originated the company's five active utility-scale sites. Background in multifamily real estate development.</div>
           </div>
           <div class="team-card">
             <div class="name">Trace Thompson</div>
             <div class="role">Co-Founder & Co-CEO · Sunshine DevCo<br>Partner · Sunshine Fund</div>
-            <div class="bio">Fifth-generation Texan with deep landowner and county relationships. Development and site origination. Created the lease structure and secured the land positions across the portfolio.</div>
+            <div class="bio">Fifth-generation Texan with deep landowner and county relationships. Development and site origination. Co-created the Texas lease structure and secured the land positions across the portfolio.</div>
           </div>
           <div class="team-card">
             <div class="name">Marcus Jacobsson</div>
@@ -1408,8 +1409,8 @@
   <div class="hero">
     <div class="container">
       <div class="hero-meta">
-        <span class="tag">DATA ROOM</span><span class="div">/</span>
-        <span>FOR APPROVED PARTNERS</span>
+        <span class="tag">Data Room</span><span class="div">/</span>
+        <span>For Approved Partners</span>
       </div>
       <h1 class="display">
         <span class="stack">The</span>
@@ -1427,61 +1428,34 @@
   <div class="hero">
     <div class="container">
       <div class="hero-meta">
-        <span class="tag">CONTACT</span><span class="div">/</span>
-        <span>POWER BUYERS · OFFTAKE · COLOCATION</span>
+        <span class="tag">Contact</span><span class="div">/</span>
+        <span>Power Buyers · Offtake · Colocation</span>
       </div>
       <h1 class="display">
         <span class="stack">Let's talk</span>
         <span class="stack"><span class="it">power.</span></span>
       </h1>
-      <p class="lede">For power buyers, data center developers, offtake partners, technology providers, landowners, county leaders, and community partners. The Sunshine DevCo team handles site discussions, community commitments, and partnership opportunities. Approved partners can sign in for site studies, GINR documentation, and project economics.</p>
-    </div>
-  </div>
-  <section>
-    <div class="container">
-      <div class="reach-out">
-        <div class="role-tag">/ REACH OUT</div>
-        <div class="name">Get in touch</div>
-        <a class="email" href="mailto:james@sunshine.fund">james@sunshine.fund</a>
-        <a class="email" href="mailto:trace@sunshine.fund" style="margin-left:28px;">trace@sunshine.fund</a>
+      <p class="lede">Power buyers, data center developers, offtake partners, landowners, and county leaders. Reach the team directly.</p>
+      <div class="contact-emails">
+        <a href="mailto:james@sunshine.fund">james@sunshine.fund</a>
+        <a href="mailto:trace@sunshine.fund">trace@sunshine.fund</a>
       </div>
     </div>
-  </section>
+  </div>
 </div>
 <style>
-  .reach-out {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--accent);
-    padding: 56px 48px;
-    margin-top: 56px;
-    max-width: 720px;
+  .contact-emails {
+    display: flex; flex-direction: column; gap: 16px;
+    margin-top: 40px;
   }
-  .reach-out .role-tag {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 24px;
-  }
-  .reach-out .name {
-    font-size: 32px; font-weight: 500; letter-spacing: -0.02em;
-    margin-bottom: 24px;
-  }
-  .reach-out a.email {
+  .contact-emails a {
     color: var(--accent); text-decoration: none;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 3px;
-    display: inline-block;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 22px; font-weight: 500; letter-spacing: -0.01em;
+    width: fit-content;
+    transition: color 0.2s;
   }
-  .reach-out a.email:hover { color: var(--accent-hot); border-color: var(--accent-hot); }
-  .reach-out .scope {
-    margin-top: 32px;
-    font-size: 14px; color: var(--muted-2);
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
-    line-height: 1.6;
-  }
+  .contact-emails a:hover { color: var(--accent-hot); }
 </style>
 <footer>
   <div class="footer-disclaimer">
